@@ -10,7 +10,8 @@ Gleam compiles to BEAM. [Orbital](https://github.com/nathanjohnson320/orbital) p
 - AtomVM already on the badge (Gleam does not replace that firmware)
 - Orbital for flash and monitor
 
-Install AtomVM once (from any example that depends on Orbital):
+Install AtomVM once (from any example that depends on Orbital). ESP32 badge and
+Pico steps are in [`01_hello_world`](01_hello_world/README.md).
 
 ```sh
 cd 01_hello_world
@@ -50,6 +51,9 @@ From an example directory:
 gleam run -m orbital flash esp32
 gleam run -m orbital monitor
 ```
+
+For Pico / Pico 2, see [`01_hello_world`](01_hello_world/README.md) (`install pico`,
+`flash pico --pico-path …`, `monitor pico`).
 
 ## Wi-Fi / MQTT
 
